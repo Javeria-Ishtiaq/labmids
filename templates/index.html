@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Welcome | My Flask Site{% endblock %}
+{% block content %}
+  <h1>Welcome to my website</h1>
+  <p>This is the landing page. Please <a href="{{ url_for('register') }}">Register</a> or <a href="{{ url_for('login') }}">Login</a>.</p>
+{% endblock %}
